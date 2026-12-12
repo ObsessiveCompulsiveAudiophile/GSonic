@@ -13,8 +13,9 @@ GSonic Reference is a high-quality speaker and room correction tool that generat
 - **Automatic Clock Drift Compensation** — No need for loopback cables or synchronized clocks
 - **Low Latency Filters** — 32,768-tap FIR filters at 48 kHz (pure C++ codebase, 341 ms processing latency)
 - **Stereo Balance** — Perceptual loudness-based stereo balancing
+- **MIMO Bass Correction (optional)** — Both speakers work together on the bass of each channel, so the room rings less
 - **Target Curve Support** — Built-in presets or bring your own custom target curves
-- **Multiple Output Formats** — Mono (L/R) and interleaved stereo WAV filters for maximum compatibility
+- **Multiple Output Formats** — Mono (L/R) and interleaved stereo WAV filters for maximum compatibility, and ready-made MIMO sets for Roon, JRiver, Equalizer APO, CamillaDSP and Hang Loose Convolver
 - **ASIO & WASAPI Support** — Choose your preferred audio backend on Windows
 
 ---
@@ -54,9 +55,10 @@ GSonic Reference is a high-quality speaker and room correction tool that generat
 1. Open the **Generate** tab
 2. Browse to the folder containing your measurement WAV files
 3. Optionally set an output folder and filter name prefix
-4. Choose a **target curve** from the provided presets, or leave on **Auto** for a natural −1 dB/octave tilt
-5. Click **Generate Filters**
-6. Load the generated filters into your convolution engine (e.g. Equalizer APO, JRiver, Roon, HQPlayer)
+4. Choose a **target curve** from the provided presets, or keep the **default room curve** (+1 dB/octave below 200 Hz, −0.5 dB/octave above 1 kHz)
+5. Optionally choose **MIMO** as the filter type, for a seat in the middle and a player that can run four filters at once
+6. Click **Generate Filters**
+7. Load the generated filters into your convolution engine (e.g. Equalizer APO, JRiver, Roon, HQPlayer)
 
 ---
 
@@ -85,7 +87,7 @@ GSonic Reference ships with several target curve presets in the `targetCurves/` 
 | | Requirement |
 |---|---|
 | **Windows** | Windows 10/11 (64-bit) |
-| **macOS** | macOS 12+ (Intel or Apple Silicon) |
+| **macOS** | macOS 14+ (Intel or Apple Silicon) |
 | **Linux** | Ubuntu 22.04+ or equivalent (64-bit) |
 | **Audio** | Any compatible audio interface |
 | **Microphone** | Measurement microphone recommended (e.g. UMIK-1, EMM-6) |
