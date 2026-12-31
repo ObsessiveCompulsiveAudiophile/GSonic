@@ -1,6 +1,6 @@
 GSonic Reference — License Agreement
 
-Copyright (c) 2025 ObsessiveCompulsiveAudiophile. All rights reserved.
+Copyright (c) 2025-2026 ObsessiveCompulsiveAudiophile. All rights reserved.
 
 TERMS AND CONDITIONS
 
@@ -13,8 +13,10 @@ TERMS AND CONDITIONS
    You may NOT:
    a) Use the Software for any commercial purpose without prior written
       permission from the copyright holder.
-   b) Reverse engineer, decompile, disassemble, or otherwise attempt to
-      derive the source code of the Software.
+   b) Reverse engineer, decompile or disassemble the Software, or otherwise
+      attempt to derive its source code or to recover or recreate its filter
+      algorithm, by hand or with automated or AI tools, except where the law
+      permits this regardless of this restriction.
    c) Modify, adapt, translate, or create derivative works based on the
       Software.
    d) Redistribute, sublicense, rent, lease, or lend the Software to any
@@ -38,9 +40,11 @@ TERMS AND CONDITIONS
    - pocketfft (BSD 3-Clause) — Copyright (c) 2010-2024 Max-Planck-Society
    - nlohmann/json (MIT License) — Copyright (c) 2013-2025 Niels Lohmann
    - Steinberg ASIO SDK 2.3 — Copyright (c) Steinberg Media Technologies GmbH
+   - Inter 4.1 font (SIL Open Font License 1.1) — Copyright (c) 2016 The Inter
+     Project Authors
 
-   Full license texts for these components are available in their respective
-   source repositories.
+   Full license texts for the open source components are in
+   THIRD-PARTY-LICENSES.txt, which comes with the Software.
 
 5. DISCLAIMER OF WARRANTY
    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
